@@ -1,0 +1,15 @@
+{
+  "name": "campus-market",
+  "version": "1.0.0",
+  "description": "CampusMarket - College Student Marketplace",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "pg": "^8.20.0"
+  }
+}
